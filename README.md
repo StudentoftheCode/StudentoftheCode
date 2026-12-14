@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on a Pest Control Simulator.
  
-- 🌱 I’m currently learning ** about SQL injections and UNION attacks. **
+- 🌱 I’m currently learning ** about automated testing and runtime modernization. **
 
 - 💬 Ask me about ** HTML5, CSS, JavaScript, Python, Passport, EJS, APIs, data structures and MERN stack. Feel free to check out my apps on my portfolio! **
   
